@@ -1,0 +1,65 @@
+/* Tổng thể trang web */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    padding: 50px;
+}
+
+h1 {
+    color: #2c3e50;
+}
+
+/* Hộp hiển thị thông số */
+.status-box {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.status-box p {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+#temp {
+    color: #e74c3c; /* Màu đỏ cho nhiệt độ */
+    font-size: 1.5rem;
+}
+
+#status {
+    color: #27ae60; /* Màu xanh cho trạng thái */
+}
+
+/* Thiết kế nút bấm */
+button {
+    width: 150px;
+    height: 50px;
+    margin: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btnOn {
+    background-color: #27ae60; /* Màu xanh lá cho nút Bật */
+}
+
+#btnOn:hover {
+    background-color: #2ecc71;
+}
+
+#btnOff {
+    background-color: #c0392b; /* Màu đỏ cho nút Tắt */
+}
+
+#btnOff:hover {
+    background-color: #e74c3c;
+}
