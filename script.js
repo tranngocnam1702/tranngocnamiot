@@ -1,5 +1,5 @@
 // Kết nối đến Broker HiveMQ
-const client = mqtt.connect('wss://broker.hivemq.com:8081/mqtt');
+const client = mqtt.connect('wss://broker.hivemq.com:8884/mqtt');
 
 // Khi kết nối thành công
 client.on('connect', () => {
