@@ -1,16 +1,18 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
-    <title>NAM METAL TECH - IOT Control</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRAN NGOC NAM - IOT Control</title>
     <link rel="stylesheet" type="text/css" href="style.css">
-    <!-- Bước quan trọng: Chèn thư viện MQTT thủ công qua CDN -->
     <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
 </head>
 <body>
-    <h1>HỆ THỐNG ĐIỀU KHIỂN XƯỞNG - TRẦN NGỌC NAM</h1>
-    
-    <div class="status-box">
-        <p>Nhiệt độ hiện tại: <span id="temp">--</span> °C</p>
+
+    <h1>HỆ THỐNG CHIẾU SÁNG THÔNG MINH - TRẦN NGỌC NAM</h1>
+
+    <div class="card">
+        <p>Cường độ ánh sáng: <span id="temp">--</span></p>
         <p>Trạng thái đèn: <span id="status">OFF</span></p>
     </div>
 
@@ -18,5 +20,6 @@
     <button id="btnOff">TẮT ĐÈN</button>
 
     <script src="script.js"></script>
+
 </body>
 </html>
