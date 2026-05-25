@@ -5,7 +5,7 @@ const client = mqtt.connect('wss://broker.hivemq.com:8884/mqtt');
 client.on('connect', () => {
     console.log("Đã kết nối MQTT thành công!");
     // Đăng ký nhận dữ liệu từ xưởng (Tận dụng lại topic cũ)
-    client.subscribe('namsmt/xuong/nhietdo');
+    client.subscribe('namsmt/xuong/anhsang');
     client.subscribe('namsmt/xuong/trangthai');
 });
 
@@ -15,7 +15,7 @@ client.on('message', (topic, message) => {
     console.log(`Nhận dữ liệu từ [${topic}]: ${payload}`);
 
     // XỬ LÝ DỮ LIỆU CẢM BIẾN ÁNH SÁNG
-    if (topic === 'namsmt/xuong/nhietdo') {
+    if (topic === 'namsmt/xuong/anhsang') {
         const lightValue = parseFloat(payload);
         
         // Hiển thị con số (0 hoặc 100) kèm ký tự %
